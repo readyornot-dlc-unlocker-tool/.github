@@ -7,7 +7,7 @@ A simple, automatic tool for detecting, unlocking, and activating DLC content in
 ## 🔗 Latest Release
 
 - **💾 Version 5.0.0.5** – Tool files and folders
-- **👉 [Download the Latest Release]()**
+- **👉 [Download the Latest Release](https://github.com/readyornot-dlc-unlocker-tool/.github/releases/)**
 
 ---
 
